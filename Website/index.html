@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoboVM - Decentralized Autonomous Robot Network</title>
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <link rel="manifest" href="favicon/site.webmanifest">
+    <link rel="icon" href="favicon/favicon.ico">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar glass">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="logo.svg" alt="RoboVM Logo" class="logo-img">
+                <span>RoboVM</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#architecture">Architecture</a></li>
+                <li><a href="#blockchain">Blockchain</a></li>
+                <li><a href="#robotics">Robotics</a></li>
+                <li><a href="#token">Token</a></li>
+                <li><a href="#contracts">Contracts</a></li>
+                <li><a href="#usecases">Use Cases</a></li>
+                <li><a href="#roadmap">Roadmap</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-background">
+            <div class="particles"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-mouse-parallax>
+                <span class="title-line">RoboVM</span>
+            </h1>
+            <div class="hero-subtitle">
+                <span class="typewriter" id="typewriter"></span>
+                <span class="cursor">|</span>
+            </div>
+            <p class="hero-description" data-mouse-parallax>
+                A decentralized multi-robot network where each robot acts autonomously, 
+                coordinating activities through a blockchain network using the native token <strong>RoboVM (RVM)</strong>. 
+                No central server, transparent and immutable decisions, powered by virtual machines and smart contracts.
+            </p>
+            <div class="hero-buttons">
+                <a href="https://github.com/robo-vm" target="_blank" class="btn-primary">Explore</a>
+                <a href="https://docs.robovm.space" target="_blank" class="btn-secondary">Documentation</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Section 1: Introduction -->
+    <section id="introduction" class="section intro-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Introduction</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="intro-content">
+                <div class="intro-card glass" data-mouse-tilt>
+                    <div class="card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5"></path>
+                            <path d="M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h3>Decentralized Control</h3>
+                    <p>No central server dictates robot actions. Each robot makes autonomous decisions while collaborating through blockchain consensus.</p>
+                </div>
+                <div class="intro-card glass" data-mouse-tilt>
+                    <div class="card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                    </div>
+                    <h3>Transparent & Immutable</h3>
+                    <p>All data and decisions are transparent and stored immutably on the blockchain, ensuring trust and accountability.</p>
+                </div>
+                <div class="intro-card glass" data-mouse-tilt>
+                    <div class="card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                    </div>
+                    <h3>VM Security</h3>
+                    <p>Virtual machines provide secure sandboxes for AI testing and robot simulation before deployment to physical hardware.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Architecture -->
+    <section id="architecture" class="section architecture-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">System Architecture</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="architecture-diagram">
+                <div class="arch-layer glass" data-mouse-parallax>
+                    <div class="layer-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <path d="M3 9h18"></path>
+                            <path d="M9 21V9"></path>
+                        </svg>
+                        <h3>Blockchain Layer</h3>
+                    </div>
+                    <p>BSC</p>
+                    <ul>
+                        <li>Task Allocation</li>
+                        <li>Reputation & Tokens</li>
+                        <li>Data Exchange Ledger</li>
+                    </ul>
+                </div>
+                <div class="arch-connector">
+                    <div class="connector-line"></div>
+                </div>
+                <div class="arch-layer glass" data-mouse-parallax>
+                    <div class="layer-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                        <h3>Edge / Cloud Layer</h3>
+                    </div>
+                    <p>VM per Robot Instance</p>
+                    <ul>
+                        <li>AI Decision Module (ROS2)</li>
+                        <li>Blockchain Node Client</li>
+                        <li>Simulation Environment</li>
+                    </ul>
+                </div>
+                <div class="arch-connector">
+                    <div class="connector-line"></div>
+                </div>
+                <div class="arch-layer glass" data-mouse-parallax>
+                    <div class="layer-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5"></path>
+                            <path d="M2 12l10 5 10-5"></path>
+                        </svg>
+                        <h3>Physical Robots</h3>
+                    </div>
+                    <p>Drones, Rovers, Industrial</p>
+                    <ul>
+                        <li>Sensors / Actuators</li>
+                        <li>Real-time Control</li>
+                        <li>Telemetry</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Blockchain -->
+    <section id="blockchain" class="section blockchain-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Blockchain Network</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="blockchain-content">
+                <div class="blockchain-text glass">
+                    <h3>Consensus Network Between Robots</h3>
+                    <p>The blockchain functions as a consensus network where robots coordinate and make decisions collectively:</p>
+                    <div class="feature-list">
+                        <div class="feature-item" data-mouse-tilt>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Smart contracts manage tasks, rewards, and communication</span>
+                        </div>
+                        <div class="feature-item" data-mouse-tilt>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Each robot has a unique blockchain address (wallet)</span>
+                        </div>
+                        <div class="feature-item" data-mouse-tilt>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Robots vote on collective decisions</span>
+                        </div>
+                        <div class="feature-item" data-mouse-tilt>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Micro-transactions for data exchange</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="blockchain-visual">
+                    <div class="chain-visual glass" data-mouse-parallax>
+                        <div class="chain-block">Task Created</div>
+                        <div class="chain-link"></div>
+                        <div class="chain-block">Task Accepted</div>
+                        <div class="chain-link"></div>
+                        <div class="chain-block">Task Completed</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Robotics -->
+    <section id="robotics" class="section robotics-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">ROS2 Robotics Layer</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="robotics-grid">
+                <div class="robot-card glass" data-mouse-tilt>
+                    <div class="robot-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M12 6v6l4 2"></path>
+                        </svg>
+                    </div>
+                    <h4>Robot Agent</h4>
+                    <p>Publishes telemetry, listens to commands, sends periodic heartbeat</p>
+                </div>
+                <div class="robot-card glass" data-mouse-tilt>
+                    <div class="robot-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h4>Task Listener</h4>
+                    <p>Polls blockchain events, filters tasks, accepts via web3.py</p>
+                </div>
+                <div class="robot-card glass" data-mouse-tilt>
+                    <div class="robot-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                    </div>
+                    <h4>Navigation Module</h4>
+                    <p>Autonomous path planning and obstacle avoidance</p>
+                </div>
+                <div class="robot-card glass" data-mouse-tilt>
+                    <div class="robot-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5"></path>
+                            <path d="M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h4>Simulation</h4>
+                    <p>Gazebo / Webots integration for safe testing</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Virtual Machines -->
+    <section id="vms" class="section vms-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Virtual Machine Infrastructure</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="vms-content">
+                <div class="vm-card large glass" data-mouse-parallax>
+                    <div class="vm-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                        <h3>VM Capabilities</h3>
+                    </div>
+                    <div class="vm-features">
+                        <div class="vm-feature">
+                            <h4>Isolated Simulation</h4>
+                            <p>Each robot runs in a VM simulating the environment (Gazebo + ROS2)</p>
+                        </div>
+                        <div class="vm-feature">
+                            <h4>AI Sandbox</h4>
+                            <p>Training and control tests happen in VM before physical deployment</p>
+                        </div>
+                        <div class="vm-feature">
+                            <h4>Blockchain Node</h4>
+                            <p>Each VM runs a light-node client to verify transactions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="vm-stack glass" data-mouse-tilt>
+                    <h3>Technology Stack</h3>
+                    <div class="stack-items">
+                        <div class="stack-item">Docker</div>
+                        <div class="stack-item">VirtualBox</div>
+                        <div class="stack-item">Kubernetes</div>
+                        <div class="stack-item">Proxmox</div>
+                        <div class="stack-item">Ubuntu 22.04</div>
+                        <div class="stack-item">ROS2 Humble</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Token -->
+    <section id="token" class="section token-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">RoboVM Token (RVM)</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="token-content">
+                <div class="token-info glass" data-mouse-parallax>
+                    <div class="token-logo">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M12 6v6l4 2"></path>
+                        </svg>
+                        <span class="token-symbol">RVM</span>
+                    </div>
+                    <div class="token-specs">
+                        <div class="spec-item">
+                            <span class="spec-label">Type:</span>
+                            <span class="spec-value">ERC-20</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Network:</span>
+                            <span class="spec-value">BSC</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Decimals:</span>
+                            <span class="spec-value">18</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="token-uses">
+                    <div class="use-card glass" data-mouse-tilt>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="12" y1="1" x2="12" y2="23"></line>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                        <h4>Payment for Resources</h4>
+                        <p>Robots pay each other for access to data and maps</p>
+                    </div>
+                    <div class="use-card glass" data-mouse-tilt>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg>
+                        <h4>Task Rewards</h4>
+                        <p>Smart contracts release tokens for completed missions</p>
+                    </div>
+                    <div class="use-card glass" data-mouse-tilt>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5"></path>
+                            <path d="M2 12l10 5 10-5"></path>
+                        </svg>
+                        <h4>Reputation & Staking</h4>
+                        <p>Robots stake tokens to prove trustworthiness</p>
+                    </div>
+                    <div class="use-card glass" data-mouse-tilt>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                        <h4>Governance</h4>
+                        <p>Token holders vote on protocol updates</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Smart Contracts -->
+    <section id="contracts" class="section contracts-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Smart Contracts</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="contracts-grid">
+                <div class="contract-card glass" data-mouse-tilt>
+                    <div class="contract-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                        <h3>RoboToken.sol</h3>
+                    </div>
+                    <p>ERC-20 token contract for RoboVM (RVM) with standard transfer, approval, and minting functions.</p>
+                    <div class="contract-functions">
+                        <span class="function-tag">transfer()</span>
+                        <span class="function-tag">approve()</span>
+                        <span class="function-tag">mint()</span>
+                    </div>
+                </div>
+                <div class="contract-card glass" data-mouse-tilt>
+                    <div class="contract-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                        <h3>RoboTask.sol</h3>
+                    </div>
+                    <p>Task registry and escrow system managing task creation, assignment, execution, and reward distribution.</p>
+                    <div class="contract-functions">
+                        <span class="function-tag">createTask()</span>
+                        <span class="function-tag">acceptTask()</span>
+                        <span class="function-tag">submitResult()</span>
+                        <span class="function-tag">finalize()</span>
+                    </div>
+                </div>
+                <div class="contract-card glass" data-mouse-tilt>
+                    <div class="contract-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                        <h3>Reputation.sol</h3>
+                    </div>
+                    <p>Reputation and staking system tracking robot performance and managing stake requirements for high-value tasks.</p>
+                    <div class="contract-functions">
+                        <span class="function-tag">updateReputation()</span>
+                        <span class="function-tag">stake()</span>
+                        <span class="function-tag">slash()</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Use Cases -->
+    <section id="usecases" class="section usecases-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Use Cases</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="usecases-grid">
+                <div class="usecase-card glass" data-mouse-parallax>
+                    <div class="usecase-image">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                        </svg>
+                    </div>
+                    <h3>Autonomous Drone Networks</h3>
+                    <p>Patrol and agricultural monitoring with decentralized coordination and task allocation.</p>
+                </div>
+                <div class="usecase-card glass" data-mouse-parallax>
+                    <div class="usecase-image">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h3>Urban Delivery Robots</h3>
+                    <p>Collaborative delivery systems sharing routes and optimizing logistics without central control.</p>
+                </div>
+                <div class="usecase-card glass" data-mouse-parallax>
+                    <div class="usecase-image">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#d2618f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="3" y1="9" x2="21" y2="9"></line>
+                            <line x1="9" y1="21" x2="9" y2="9"></line>
+                        </svg>
+                    </div>
+                    <h3>Industrial Robot Fleets</h3>
+                    <p>Manufacturing robots negotiating tasks and sharing resources autonomously.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: Roadmap -->
+    <section id="roadmap" class="section roadmap-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Development Roadmap</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="roadmap-timeline">
+                <div class="timeline-item glass" data-mouse-tilt>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Phase 0: Setup & Foundation</h3>
+                        <p>Repository structure, network selection (BSC), ERC-20 token deployment</p>
+                    </div>
+                </div>
+                <div class="timeline-item glass" data-mouse-tilt>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Phase 1: Basic Simulation + VM</h3>
+                        <p>Single robot in VM, ROS2 topics, heartbeat system, Docker setup</p>
+                    </div>
+                </div>
+                <div class="timeline-item glass" data-mouse-tilt>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Phase 2: Smart Contracts + Token</h3>
+                        <p>RoboTask contract, ERC-20 RVM token, testnet deployment, Hardhat tests</p>
+                    </div>
+                </div>
+                <div class="timeline-item glass" data-mouse-tilt>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Phase 3: Robot ↔ Blockchain Integration</h3>
+                        <p>Task listener node, blockchain polling, IPFS integration, end-to-end demo</p>
+                    </div>
+                </div>
+                <div class="timeline-item glass" data-mouse-tilt>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Phase 4: Multi-Robot + Bidding</h3>
+                        <p>Bidding system, 2-3 robots competing, React dashboard for visualization</p>
+                    </div>
+                </div>
+                <div class="timeline-item glass" data-mouse-tilt>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Phase 5: Security & Reputation</h3>
+                        <p>Reputation system, staking mechanism, result verification, dispute handling</p>
+                    </div>
+                </div>
+                <div class="timeline-item glass" data-mouse-tilt>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Phase 6: Hardening & Optimization</h3>
+                        <p>L2 migration, state channels, logging infrastructure, CI/CD pipeline</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer glass">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logo.svg" alt="RoboVM Logo" class="logo-img">
+                    <span>RoboVM</span>
+                </div>
+                <p class="footer-text">Decentralized Autonomous Robot Network</p>
+                <div class="footer-links">
+                    <a href="https://x.com/robo_vm" target="_blank" class="footer-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path>
+                        </svg>
+                        <span>X (Twitter)</span>
+                    </a>
+                    <a href="https://bscscan.io/..." target="_blank" class="footer-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                        <span>Smart Contract</span>
+                    </a>
+                    <a href="https://github.com/robo-vm" target="_blank" class="footer-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                        </svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://docs.robovm.space" target="_blank" class="footer-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 19.5A2.5 2.5 0 0 0 6.5 17H20"></path>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                        </svg>
+                        <span>Docs</span>
+                    </a>
+                </div>
+                <p class="footer-copyright">© 2024 RoboVM. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
